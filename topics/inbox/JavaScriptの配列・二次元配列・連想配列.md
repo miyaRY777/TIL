@@ -1,4 +1,4 @@
-# TIL：JavaScriptの配列・二次元配列・連想配列
+# JavaScriptの配列・二次元配列・連想配列
 
 ## 1. 配列
 

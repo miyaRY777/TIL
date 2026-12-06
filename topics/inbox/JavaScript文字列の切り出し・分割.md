@@ -12,9 +12,14 @@
 const text = "JavaScript";
 
 console.log(text.slice(0, 4)); // Java
-console.log(text.substring(4, 10)); // Script
 console.log(text.split("a")); // [ 'J', 'v', 'Script' ]
+
+const str = "Mozilla";
+console.log(str.substring(1, 3)); // oz
+console.log(str.substring(2)); // zilla
 ```
+
+`substring(1, 3)` は0始まりの位置1から位置3の直前までを取り出す。終了位置を省略した `substring(2)` は位置2から末尾までを取り出す。
 
 `slice()` は負の位置を末尾から数えられるが、`substring()` は負の位置を `0` として扱うなど、位置指定の動作に違いがある。
 

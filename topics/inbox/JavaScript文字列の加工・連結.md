@@ -9,15 +9,17 @@
 ## 具体例
 
 ```javascript
-const rawText = "  HELLO world  ";
+const greeting = "   Hello world!   ";
+console.log(greeting); // "   Hello world!   "
+console.log(greeting.trim()); // "Hello world!"
 
-console.log(rawText.trim()); // HELLO world
-console.log(rawText.trim().toLowerCase()); // hello world
-console.log(rawText.trim().replace("world", "JavaScript")); // HELLO JavaScript
+const test_3 = "テストです";
+console.log(test_3.replace("テスト", "ファイト")); // ファイトです
+
+console.log("HELLO world".toLowerCase()); // hello world
 console.log("Hello".concat(" ", "JavaScript")); // Hello JavaScript
 ```
 
-メソッドの戻り値へ続けて別のメソッドを呼び出すことで、複数の加工を順番に適用できる。
 
 ## 要約
 
@@ -29,7 +31,7 @@ console.log("Hello".concat(" ", "JavaScript")); // Hello JavaScript
 
 ## 後で試す
 
-- [ ] 元の `rawText` を出力し、メソッド実行後も変更されていないことを確認する
+- [ ] `trim()` の実行後に元の `greeting` を出力し、両端の空白が残っていることを確認する
 
 ## 参考
 

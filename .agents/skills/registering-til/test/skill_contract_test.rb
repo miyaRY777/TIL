@@ -74,6 +74,42 @@ class RegisteringTilSkillContractTest < Minitest::Test
     ]
   end
 
+  def test_skill_defines_depth_states_and_primary_completion
+    skill = read(SKILL_PATH)
+
+    assert_includes skill, "標準"
+    assert_includes skill, "重点"
+    assert_includes skill, "登録済み／一次完成／定着"
+    assert_includes skill, "登録の翌日以降"
+    assert_includes skill, "一次完成しても自動では移動しない"
+    assert_includes skill, "いつ使う／いつ使わない"
+  end
+
+  def test_skill_defines_spaced_review_with_workspace_as_source_of_truth
+    skill = read(SKILL_PATH)
+
+    assert_includes skill, "間隔復習"
+    assert_includes skill, "TIL学習ワークスペース"
+    assert_includes skill, "実際に復習を終えた日から数える"
+    assert_includes skill, "復習キュー"
+    assert_includes skill, "失敗したその段階だけ"
+    assert_includes skill, "定着"
+  end
+
+  def test_templates_contain_question_stumble_and_review_sections
+    daily = read(DAILY_TEMPLATE_PATH)
+    topic = read(TOPIC_TEMPLATE_PATH)
+
+    assert_order daily, [
+      "#### 問い", "#### つまずき", "#### いつ使う／いつ使わない",
+      "#### 後で試す", "判断・応用", "#### 復習", "#### 参考"
+    ]
+    assert_order topic, [
+      "## 問い", "## つまずき", "## いつ使う／いつ使わない",
+      "## 後で試す", "判断・応用", "## 復習記録", "## 参考", "## 出典"
+    ]
+  end
+
   def test_uncertain_categories_route_to_topics_inbox
     skill = read(SKILL_PATH)
 

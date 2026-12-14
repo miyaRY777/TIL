@@ -37,5 +37,22 @@ console.log(total); // 8
 - [MDN：return](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Statements/return)
 
 ## 出典
-
 - [2026-12-04のTIL](../../2026/12/2026-12-04_study.md)
+
+
+## 2026-12-14の追記
+`return` で計算結果を直接返すには？
+
+`return` の直後に式を書ける。式を評価した結果が呼び出し元へ返る。
+
+```javascript
+function sum(a, b) {
+  return a + b;
+}
+console.log(sum(3, 5)); // 8
+```
+
+`a + b` の結果を一時変数に入れずに返している。
+
+- [12月14日のTIL](../../2026/12/2026-12-14_study.md)
+- [照合資料：ECMAScript仕様](https://tc39.es/ecma262/multipage/ecmascript-language-statements-and-declarations.html#sec-return-statement)

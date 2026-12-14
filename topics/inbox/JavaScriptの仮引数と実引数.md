@@ -35,5 +35,22 @@ showComment("コメント"); // コメント
 - [MDN：関数](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Functions)
 
 ## 出典
-
 - [2026-12-04のTIL](../../2026/12/2026-12-04_study.md)
+
+
+## 2026-12-14の追記
+オブジェクトを引数に渡した関数の中で、プロパティをどう読む？
+
+関数の仮引数でオブジェクトを受け取り、名前が分かっているプロパティはドット記法で参照できる。
+
+```javascript
+function showName(user) {
+  console.log(user.name);
+}
+showName({ name: "本田" }); // 本田
+```
+
+`user` が仮引数で、`user.name` が受け取ったオブジェクトの値を読む箇所。
+
+- [12月14日のTIL](../../2026/12/2026-12-14_study.md)
+- [照合資料：ECMAScript仕様](https://tc39.es/ecma262/multipage/ecmascript-language-expressions.html#sec-property-accessors)

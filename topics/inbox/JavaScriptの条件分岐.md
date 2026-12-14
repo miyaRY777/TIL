@@ -37,5 +37,38 @@ if (signal === "red") {
 - [MDN：if...else](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Statements/if...else)
 
 ## 出典
-
 - [2026-12-02のTIL](../../2026/12/2026-12-02_study.md)
+
+
+## 2026-12-14の追記
+独立した2つの `if` と `if...else if` はどう使い分ける？
+
+両条件をそれぞれ判定したい場合は `if` を2つ置く。先に当てはまった分岐だけを実行したい場合は `else if` でつなぐ。
+
+```javascript
+const hobbyName = "";
+const category = "";
+
+// 方法1：見つかったエラーをすべて表示する
+if (hobbyName === "") {
+  console.log("趣味名を入力してください");
+}
+if (category === "") {
+  console.log("カテゴリを選んでください");
+}
+
+// 方法2：最初に見つかったエラーを1件だけ表示する
+if (hobbyName === "") {
+  console.log("趣味名を入力してください");
+} else if (category === "") {
+  console.log("カテゴリを選んでください");
+}
+```
+
+空文字列 `""` は、趣味名が空欄で、カテゴリも未選択であることを表している。
+
+- 方法1では、趣味名を確認したあとにカテゴリも確認する。両方が空なので、メッセージが2件表示される。
+- 方法2では、趣味名が空欄だと分かった時点で、そのメッセージを表示して分岐を終える。カテゴリを確認するのは、趣味名が入力されている場合だけ。この入力では、メッセージは1件だけ表示される。
+
+- [12月14日のTIL](../../2026/12/2026-12-14_study.md)
+- [照合資料：ECMAScript仕様](https://tc39.es/ecma262/multipage/ecmascript-language-statements-and-declarations.html#sec-if-statement)

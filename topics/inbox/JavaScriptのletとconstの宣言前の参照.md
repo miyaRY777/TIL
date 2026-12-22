@@ -1,7 +1,9 @@
 # JavaScriptのletとconstの宣言前の参照
 状態：登録済み（標準）
+種類：説明型
+分類：JavaScript
 
-## 問い
+## 表（問い）
 `let` や `const` の変数は、いつから値を参照できる？
 
 ## 定義（結論）
@@ -15,7 +17,7 @@ console.log(count); // 3
 
 `count` は宣言と初期化を済ませてから参照している。
 
-## 要約
+## 裏（要約）
 - 未記入（後で自分の言葉でまとめる）
 
 ## つまずき
@@ -30,13 +32,30 @@ console.log(count); // 3
 ## 後で試す
 - [ ] 確認：2行の順番を入れ替え、エラーを確認する。
 
-## 復習記録
+## 旧復習記録（移行前）
 - 一次完成日：なし
 - 履歴：なし
-- 最終復習日：なし
+- 旧最終復習日（移行前）：なし
 
 ## 参考
 - [照合資料：ECMAScript仕様](https://tc39.es/ecma262/multipage/ecmascript-language-statements-and-declarations.html#sec-let-and-const-declarations)
 
 ## 出典
 - [12月14日のTIL](../../2026/12/2026-12-14_study.md)
+
+## 管理情報
+- 出典：上記「出典」参照（既存リンクを保持）
+- 学習日の根拠：既存の日付別TILリンクの最初の日付（今回ユーザー承認）。
+- 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)）
+- 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：3。
+
+## 復習管理
+- 学習日：2026-12-14
+- 復習状態：予定
+- 復習段階：第1回（1日後）
+- 最終復習日：未実施
+- 次回復習日：2026-12-15
+- 最終評価：未評価
+
+### 復習履歴
+- なし

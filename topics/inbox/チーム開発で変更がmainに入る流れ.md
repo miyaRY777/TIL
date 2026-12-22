@@ -1,7 +1,9 @@
 # チーム開発で変更がmainに入る流れ
 状態：登録済み（標準）
+種類：説明型
+分類：Git・GitHub
 
-## 問い
+## 表（問い）
 チーム開発で、自分の変更はどのような流れで main に入りますか？
 
 ## 定義（結論）
@@ -28,7 +30,7 @@ GitHubのプルリクエストのマージ方式は3つあり、チームでル�
 
 コンフリクト（競合）は主にマージの場面で起きる。全員が同じファイルの同じ場所を触っていると、プルリクエストを main に入れるときにぶつかる。
 
-## 要約
+## 裏（要約）
 - 未記入（後で自分の言葉でまとめる）
 - ※ 確定は登録の翌日以降に、ノートを閉じて思い出してから行う
 
@@ -45,13 +47,32 @@ GitHubのプルリクエストのマージ方式は3つあり、チームでル�
 - [ ] 確認：なし
 - [ ] 判断・応用：なし
 
-## 復習記録
+## 旧復習記録（移行前）
 - 一次完成日：なし
 - 履歴：なし
-- 最終復習日：なし
+- 旧最終復習日（移行前）：なし
 
 ## 参考
 - [GitHub Docs：プルリクエストについて](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
 ## 出典
 - [2026-12-10のTIL](../../2026/12/2026-12-10_study.md)
+
+## 管理情報
+- 出典：上記「出典」参照（既存リンクを保持）
+- 学習日の根拠：既存の日付別TILリンクの最初の日付（今回ユーザー承認）。
+- 今回の照合：要修正・復習保留（2026-12-23；[資料1](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)、[資料2](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github)）
+- 今回のコード実行：対象外（実行用コードなし）。
+- 確認事項：元の定義にある「必ず」「だけ」やマージコミットが常に作られるとの説明は一般的な Git/GitHub の仕様ではない。採用するチームの運用ルールに限定し、merge / squash / rebase の違いを反映する修正の承認が必要。
+- 復習開始承認後の初回期限候補：2026-12-11
+
+## 復習管理
+- 学習日：2026-12-10
+- 復習状態：確認待ち
+- 復習段階：第1回（1日後）
+- 最終復習日：未実施
+- 次回復習日：未確定
+- 最終評価：未評価
+
+### 復習履歴
+- なし

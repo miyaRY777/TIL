@@ -45,8 +45,22 @@ Webサーバー、CLIツール、フロントエンドの開発ツールの実�
 - [Node.js公式：Introduction to Node.js](https://nodejs.org/learn/getting-started/introduction-to-nodejs)
 
 ## 管理情報
-- 学習日：2026-12-22
+- 旧管理情報の学習日：2026-12-22
 - 出典：[日付別TIL](../../2026/12/2026-12-22_study.md)
 - 照合：照合済み（上記公式資料、2026-12-22）
 - コード実行：期待出力：`Hello, Node.js!`。同じJavaScriptをNode.jsで実行し確認済み。
-- 復習記録：なし（2周目・3周目未完了）
+- 旧復習記録（移行前）：なし（2周目・3周目未完了）
+- 学習日の根拠：既存の明記（ユーザー確認済み）。
+- 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)、[資料2](https://docs.npmjs.com/about-npm)）
+- 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：Hello, Node.js!。 node app.js と同等のJavaScript例を実行。
+
+## 復習管理
+- 学習日：2026-12-22
+- 復習状態：予定
+- 復習段階：第1回（1日後）
+- 最終復習日：未実施
+- 次回復習日：2026-12-23
+- 最終評価：未評価
+
+### 復習履歴
+- なし

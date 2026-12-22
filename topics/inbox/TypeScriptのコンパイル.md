@@ -1,0 +1,51 @@
+# TypeScriptのコンパイル
+状態：登録済み
+種類：説明型
+分類：TypeScript
+
+## 表（問い）
+TypeScriptをJavaScriptに変換するとき、型注釈と実行されるコードはそれぞれどうなりますか？
+
+## 裏（要約）
+- 未記入（後で表だけ見て思い出し、自分の言葉で書く）
+
+## つまずき
+- なし（記録されたつまずきなし）
+
+## 裏付け
+
+### 定義（結論）
+TypeScriptのコンパイルとは、TypeScriptで書かれたコードをJavaScriptに変換する処理である。
+
+### 仕組み
+通常のブラウザはTypeScriptの型注釈を直接解釈しないため、JavaScriptへ変換する。変換時に型注釈などが除去され、生成されたJavaScriptがブラウザで実行される。
+
+### 具体例
+変換前（app.ts）：
+```ts
+let price: number = 1680;
+console.log(price);
+```
+変換後の一例（app.js）：
+```js
+let price = 1680;
+console.log(price);
+```
+出力形式はコンパイラの設定によって異なる。
+
+期待出力：`1680`。変換例は公式資料で照合、tscによる変換は未実施。
+
+### 関連トピック
+- [TypeScriptとは](TypeScriptとは.md)
+- [tscとは](tscとは.md)
+- [Viteと型チェック](Viteと型チェック.md)
+
+### 参考
+- [TypeScript公式：The Basics](https://www.typescriptlang.org/docs/handbook/2/basic-types.html)
+
+## 管理情報
+- 学習日：2026-12-22
+- 出典：[日付別TIL](../../2026/12/2026-12-22_study.md)
+- 照合：照合済み（上記公式資料、2026-12-22）
+- コード実行：期待出力：`1680`。変換例は公式資料で照合、tscによる変換は未実施。
+- 復習記録：なし（2周目・3周目未完了）

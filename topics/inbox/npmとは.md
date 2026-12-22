@@ -1,0 +1,50 @@
+# npmとは
+状態：登録済み
+種類：説明型
+分類：TypeScript / 開発環境
+
+## 表（問い）
+npmはパッケージの導入・管理において何を担当しますか？
+
+## 裏（要約）
+- 未記入（後で表だけ見て思い出し、自分の言葉で書く）
+
+## つまずき
+- なし（記録されたつまずきなし）
+
+## 裏付け
+
+### 定義（結論）
+npmとは、JavaScriptの開発に必要なパッケージの取得・インストール・依存関係の管理などに利用する仕組みである。
+
+### 仕組み
+npmには、パッケージを配布するレジストリ、Webサイト、コマンドラインツールがある。開発者はnpmコマンドを通じて必要なパッケージを導入し、プロジェクトで利用できる。
+
+### 具体例
+Node.jsとnpmが利用可能な環境で、TypeScriptをプロジェクトに導入する。
+
+```bash
+npm init -y
+npm install --save-dev typescript
+```
+
+- `npm init -y`：初期設定でpackage.jsonを作成する。
+- `npm install --save-dev typescript`：TypeScriptを開発用の依存パッケージとして追加する。
+
+期待結果：package.jsonが作られ、TypeScriptがdevDependenciesに追加される。インストールは未実施。
+
+### 関連トピック
+- [Node.jsとは](Node.jsとは.md)
+- [tscとは](tscとは.md)
+
+### 参考
+- [npm公式：About npm](https://docs.npmjs.com/about-npm/)
+- [npm公式：npm-init](https://docs.npmjs.com/cli/v11/commands/npm-init/)
+- [TypeScript公式：Download TypeScript](https://www.typescriptlang.org/download/)
+
+## 管理情報
+- 学習日：2026-12-22
+- 出典：[日付別TIL](../../2026/12/2026-12-22_study.md)
+- 照合：照合済み（上記公式資料、2026-12-22）
+- コード実行：期待結果：package.jsonが作られ、TypeScriptがdevDependenciesに追加される。インストールは未実施。
+- 復習記録：なし（2周目・3周目未完了）

@@ -1,0 +1,61 @@
+# tscとは
+状態：登録済み
+種類：判断型
+分類：TypeScript / 開発環境
+
+## 表（問い）
+JavaScriptを生成する場合、型エラー時に出力しない場合、型チェックだけする場合は、どのtscコマンドを選びますか？
+
+## 裏（要約）
+- 未記入（後で表だけ見て思い出し、自分の言葉で書く）
+
+## つまずき
+- なし（記録されたつまずきなし）
+
+## 裏付け
+
+### 定義（結論）
+tscとは、TypeScriptの型チェックやJavaScriptへの変換を行うTypeScriptコンパイラを実行するコマンドである。出力の有無はオプションや設定によって変わる。
+
+### 仕組み
+tscはTypeScriptのコードを解析し、型の不一致などを検出する。また、設定に応じて型注釈を取り除き、JavaScriptのコードを生成する。
+
+### 具体例
+TypeScriptがインストールされたプロジェクトで実行する。
+
+```bash
+npx tsc app.ts
+```
+
+app.tsを対象としてJavaScriptに変換する。
+
+```bash
+npx tsc --noEmitOnError app.ts
+```
+
+エラーがある場合に出力を行わない。
+
+```bash
+npx tsc --noEmit
+```
+
+tsconfig.jsonがあるプロジェクトで、コードを出力せずに型チェックする。
+
+期待結果：JavaScript生成、型エラー時の出力停止、出力なしの型チェック。tsc未導入のため未実行。
+
+### 関連トピック
+- [TypeScriptのコンパイル](TypeScriptのコンパイル.md)
+- [Node.jsとは](Node.jsとは.md)
+- [npmとは](npmとは.md)
+- [Viteと型チェック](Viteと型チェック.md)
+
+### 参考
+- [TypeScript公式：tsc CLI Options](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
+- [TypeScript公式：The Basics](https://www.typescriptlang.org/docs/handbook/2/basic-types.html)
+
+## 管理情報
+- 学習日：2026-12-22
+- 出典：[日付別TIL](../../2026/12/2026-12-22_study.md)
+- 照合：照合済み（上記公式資料、2026-12-22）
+- コード実行：期待結果：JavaScript生成、型エラー時の出力停止、出力なしの型チェック。tsc未導入のため未実行。
+- 復習記録：なし（2周目・3周目未完了）

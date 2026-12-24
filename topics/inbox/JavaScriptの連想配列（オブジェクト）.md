@@ -4,7 +4,7 @@
 分類：JavaScript
 
 ## 表（問い）
-連想配列はキーと値をどう対応づけて、値をどう取り出しますか？
+連想配列とは何ですか？ また、連想配列から値を取り出すにはどうすればよいですか？
 
 ## 定義（結論）
 連想配列は、キーと値をペアで持ち、キーを指定して対応する値を取り出せるデータ構造。JavaScriptでは、たとえばオブジェクト `{}` でこの形を表せる。
@@ -23,8 +23,7 @@ console.log(hobbyCounts["映画"]); // 5
 趣味の名前が**キー**、その趣味が好きな人の数が**値**で、`hobbyCounts["映画"]` で「映画」に対応する人数を取り出せる。順番に並べるだけなら通常の配列、行と列で扱うなら二次元配列を使う。
 
 ## 裏（要約）
-- 未記入（後で自分の言葉でまとめる）
-- ※ 確定は登録の翌日以降に、ノートを閉じて思い出してから行う
+連想配列とは、キーと値を対応づけて管理するデータ構造である。JavaScriptではオブジェクトを使って表現でき、中括弧 {} の中にキーと値の組を記述する。値を取り出すには、オブジェクト.キー名 のようにドット記法でキーを直接指定するか、オブジェクト[式] のようにブラケット記法でキーを指定する。
 
 ## つまずき
 - なし
@@ -56,13 +55,16 @@ console.log(hobbyCounts["映画"]); // 5
 - 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Language_overview)、[資料2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)）
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：5。
 
+- 2026-12-24の復習照合資料：https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Operators/Property_accessors 、https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Operators/Object_initializer
+- 2026-12-24のコード確認：Node.jsで user.name、user[key]、user["age"] が期待どおり返ることを確認。
+
 ## 復習管理
 - 学習日：2026-12-01
 - 復習状態：予定
-- 復習段階：第1回（1日後）
-- 最終復習日：未実施
-- 次回復習日：2026-12-02
-- 最終評価：未評価
+- 復習段階：第2回（3日後）
+- 最終復習日：2026-12-24
+- 次回復習日：2026-12-25
+- 最終評価：正解
 
 ### 復習履歴
-- なし
+- 2026-12-24｜第1回（1日後）｜正解｜次回：2026-12-25｜つまずき：なし（キーと値の対応と2種類の参照方法を説明できた。JavaScriptでのオブジェクトを配列と区別し、連想配列一般の定義とオブジェクトリテラルの書き方を区別する点を補足）

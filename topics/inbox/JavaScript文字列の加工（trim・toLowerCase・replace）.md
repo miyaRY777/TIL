@@ -24,8 +24,7 @@ console.log("HELLO world".toLowerCase()); // hello world
 いずれのメソッドも元の文字列はそのままで、加工した新しい文字列を返す。
 
 ## 裏（要約）
-- 未記入（後で自分の言葉でまとめる）
-- ※ 確定は登録の翌日以降に、ノートを閉じて思い出してから行う
+trim()：文字列の前後の空白を取り除くメソッドである。toLowerCase()：文字列を小文字に変換するメソッドである。replace()：文字列の指定した部分を別の文字列に置き換えるメソッドである。
 
 ## つまずき
 - なし
@@ -58,13 +57,16 @@ console.log("HELLO world".toLowerCase()); // hello world
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：   Hello world!   ／Hello world!／ファイトです／hello world。
 - 確認事項：例は単一箇所の置換。全件置換の補足は元の未確認欄を保持。
 
+- 2026-12-24の復習照合資料：https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/trim 、https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/toLowerCase 、https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/replace
+- 2026-12-24のコード確認：Node.jsで trim、toLowerCase、replace の各処理と、文字列指定のreplaceが最初の一致箇所のみを置き換えることを確認（4件成功）。
+
 ## 復習管理
 - 学習日：2026-12-05
 - 復習状態：予定
 - 復習段階：第1回（1日後）
-- 最終復習日：未実施
-- 次回復習日：2026-12-06
-- 最終評価：未評価
+- 最終復習日：2026-12-24
+- 次回復習日：2026-12-25
+- 最終評価：一部不足
 
 ### 復習履歴
-- なし
+- 2026-12-24｜第1回（1日後）｜一部不足｜次回：2026-12-25｜つまずき：toLowerCase() の役割を思い出せなかった。

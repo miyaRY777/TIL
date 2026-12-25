@@ -16,9 +16,13 @@ console.log("Hello".concat(" ", "JavaScript")); // Hello JavaScript
 
 引数に渡した文字列が、元の文字列の後ろへ順につながる。
 
+### 追加の確認例（2026-12-25）
+```javascript
+console.log(JSON.stringify((()=>{const original="Hello";return [original.concat(" ","World"),original]})())); // ["Hello World","Hello"]
+```
+
 ## 裏（要約）
-- 未記入（後で自分の言葉でまとめる）
-- ※ 確定は登録の翌日以降に、ノートを閉じて思い出してから行う
+- concat() は、元の文字列に引数で指定した文字列を順番に連結し、新しい文字列を返すメソッドである。元の文字列は変更しない。
 
 ## つまずき
 - なし
@@ -40,6 +44,7 @@ console.log("Hello".concat(" ", "JavaScript")); // Hello JavaScript
 
 ## 参考
 - [MDN：String](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String)
+- [照合資料1](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/concat)
 
 ## 出典
 - [2026-12-05のTIL](../../2026/12/2026-12-05_study.md)
@@ -50,13 +55,21 @@ console.log("Hello".concat(" ", "JavaScript")); // Hello JavaScript
 - 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)）
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：Hello JavaScript。
 
+## 今回の復習・確認（2026-12-25）
+- 初回評価：思い出せなかった
+- つまずき：concat() の役割を思い出せなかった。
+- 再回答評価：正解
+- 初回評価を維持して同じ段階を翌日再試行。
+- コード実行：Node.js v24.24.0で今回追加の確認例1件を実行し、期待値と一致。
+
 ## 復習管理
 - 学習日：2026-12-05
-- 復習状態：予定
+- 復習開始日：2026-12-05
+- 復習状態：reviewing
 - 復習段階：第1回（1日後）
-- 最終復習日：未実施
-- 次回復習日：2026-12-06
-- 最終評価：未評価
+- 最終復習日：2026-12-25
+- 次回復習日：2026-12-26
+- 最終評価：思い出せなかった
 
 ### 復習履歴
-- なし
+- 2026-12-25｜第1回（1日後）｜思い出せなかった｜次回：2026-12-26｜つまずき：concat() の役割を思い出せなかった。

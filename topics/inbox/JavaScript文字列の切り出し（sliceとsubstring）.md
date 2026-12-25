@@ -4,7 +4,7 @@
 分類：JavaScript
 
 ## 表（問い）
-文字列の一部は、slice() と substring() でどう取り出しますか？
+slice() と substring() は、文字列の一部をどのように取り出すメソッドですか？ また、終了位置を省略した場合、負のインデックスを指定した場合、開始位置が終了位置より大きい場合、開始位置と終了位置が同じ場合、それぞれどのように動作しますか？
 
 ## 定義（結論）
 `slice()` と `substring()` は、開始位置と終了位置を指定して文字列の一部を取り出すメソッド。どちらも終了位置の文字は含まない。
@@ -22,9 +22,38 @@ console.log(str.substring(2)); // zilla
 
 `substring(1, 3)` は0始まりの位置1から位置3の直前までを取り出す。終了位置を省略した `substring(2)` は位置2から末尾までを取り出す。`slice()` は負の位置を末尾から数えられるが、`substring()` は負の位置を `0` として扱うなど、位置指定の動作に違いがある。
 
+### 比較表
+
+| 条件 | slice() | substring() |
+| --- | --- | --- |
+| 終了位置の省略 | 末尾まで | 末尾まで |
+| 負の値 | 末尾から数える（範囲外は0） | 0として扱う |
+| 変換後の開始位置 > 終了位置 | 空文字列 | 位置を入れ替える |
+| 変換後の開始位置 = 終了位置 | 空文字列 | 空文字列 |
+
+### 仕組み（substring の負の値）
+
+```mermaid
+flowchart TD
+  A["substring(-6)"] --> B["負の開始位置を 0 に変換"]
+  B --> C["終了位置を省略：末尾まで"]
+  C --> D["全文を返す"]
+```
+
+図解は[Mermaid公式のflowchart構文](https://mermaid.js.org/syntax/flowchart.html)を使用。描画は未検証。
+
+### 追加の確認例（2026-12-25）
+```javascript
+console.log(JSON.stringify(["JavaScript".slice(0,4),"JavaScript".substring(0,4)])); // ["Java","Java"]
+console.log(JSON.stringify(["JavaScript".slice(4),"JavaScript".substring(4)])); // ["Script","Script"]
+console.log(JSON.stringify(["JavaScript".slice(-6),"JavaScript".substring(-6)])); // ["Script","JavaScript"]
+console.log(JSON.stringify(["JavaScript".slice(5,2),"JavaScript".substring(5,2)])); // ["","vaS"]
+console.log(JSON.stringify(["JavaScript".slice(3,3),"JavaScript".substring(3,3)])); // ["",""]
+console.log(JSON.stringify(["JavaScript".slice(-3,2),"JavaScript".substring(-3,2)])); // ["","Ja"]
+```
+
 ## 裏（要約）
-- 未記入（後で自分の言葉でまとめる）
-- ※ 確定は登録の翌日以降に、ノートを閉じて思い出してから行う
+- slice() と substring() は、開始位置から終了位置の直前までの文字列を取り出すメソッドである。終了位置を省略した場合、どちらも末尾まで取り出す。負のインデックスを指定した場合、slice() は末尾から位置を数え、substring() は0として扱う。有効なインデックスに変換した後、開始位置が終了位置より大きい場合、slice() は空文字列を返し、substring() は開始位置と終了位置を入れ替える。開始位置と終了位置が同じ場合、どちらも空文字列を返す。
 
 ## つまずき
 - なし
@@ -33,7 +62,8 @@ console.log(str.substring(2)); // zilla
 - 未記入
 
 ## 未確認
-- `slice()` と `substring()` で開始位置が終了位置より大きい場合の違い
+- 上記の開始位置・終了位置の逆転を2026-12-25の追加例で確認。
+- Mermaidの描画は未検証。
 
 ## 後で試す
 - [ ] 確認：`slice(-6)` を実行し、末尾から文字列を取り出す
@@ -46,6 +76,8 @@ console.log(str.substring(2)); // zilla
 
 ## 参考
 - [MDN：String](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String)
+- [照合資料1](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/slice)
+- [照合資料2](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/substring)
 
 ## 出典
 - [2026-12-05のTIL](../../2026/12/2026-12-05_study.md)
@@ -56,13 +88,22 @@ console.log(str.substring(2)); // zilla
 - 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice)、[資料2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring)）
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：Java／oz／zilla。
 
+## 今回の復習・確認（2026-12-25）
+- 初回評価：思い出せなかった
+- つまずき：slice() と substring() の使い方・違いを思い出せなかった。
+- 再回答評価：一部不足（終了位置の直前、変換後の位置比較が不足）
+- 初回評価を維持して同じ段階を翌日再試行。
+- 追加のつまずき：substring(-6) が全文を返す理由、変換後のインデックスの意味。
+- コード実行：Node.js v24.24.0で今回追加の確認例6件を実行し、期待値と一致。
+
 ## 復習管理
 - 学習日：2026-12-05
-- 復習状態：予定
+- 復習開始日：2026-12-05
+- 復習状態：reviewing
 - 復習段階：第1回（1日後）
-- 最終復習日：未実施
-- 次回復習日：2026-12-06
-- 最終評価：未評価
+- 最終復習日：2026-12-25
+- 次回復習日：2026-12-26
+- 最終評価：思い出せなかった
 
 ### 復習履歴
-- なし
+- 2026-12-25｜第1回（1日後）｜思い出せなかった｜次回：2026-12-26｜つまずき：slice() と substring() の使い方・違いを思い出せなかった。

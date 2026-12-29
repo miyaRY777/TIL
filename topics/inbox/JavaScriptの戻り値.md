@@ -9,7 +9,7 @@
 ## 定義（結論）
 戻り値は、関数が呼び出し元へ返す値。`return` 文を実行すると、その値を呼び出し元へ返して関数の実行を終了する。
 
-返された値は、変数へ代入したり、別の処理に利用したりできる。`return` を実行せずに関数が終了した場合、戻り値は `undefined` になる。
+返された値は、変数へ代入したり、別の処理に利用したりできる。通常の関数（およびブロック本体のアロー関数）が `return` を実行せずに正常終了した場合、戻り値は `undefined` になる。式本体のアロー関数は、明示的な `return` がなくても式の評価結果を返す。
 
 ## 具体例
 ```javascript
@@ -69,6 +69,12 @@ console.log(sum(3, 5)); // 8
 - [12月14日のTIL](../../2026/12/2026-12-14_study.md)
 - [照合資料：ECMAScript仕様](https://tc39.es/ecma262/multipage/ecmascript-language-statements-and-declarations.html#sec-return-statement)
 
+## 2026-12-29の追記
+式本体のアロー関数とブロック本体の違いは、[JavaScriptのアロー関数の波括弧の省略と暗黙的な戻り値](JavaScript%E3%81%AE%E3%82%A2%E3%83%AD%E3%83%BC%E9%96%A2%E6%95%B0%E3%81%AE%E6%B3%A2%E6%8B%AC%E5%BC%A7%E3%81%AE%E7%9C%81%E7%95%A5%E3%81%A8%E6%9A%97%E9%BB%99%E7%9A%84%E3%81%AA%E6%88%BB%E3%82%8A%E5%80%A4.md) を参照。
+
+- [MDN：アロー関数式](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+- [2026-12-29の日付別TIL](../../2026/12/2026-12-29_study.md)
+
 ## 管理情報
 - 出典：上記「出典」参照（既存リンクを保持）
 - 学習日の根拠：既存の日付別TILリンクの最初の日付（今回ユーザー承認）。
@@ -77,6 +83,8 @@ console.log(sum(3, 5)); // 8
 
 - 2026-12-24の復習照合資料：https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Statements/return
 - 2026-12-24のコード確認：未実行
+
+- 2026-12-29追記：式本体・ブロック本体の違いを照合・実行確認済み（Node.js v24.24.0、5、5、undefined）。
 
 ## 復習管理
 - 学習日：2026-12-04

@@ -45,11 +45,45 @@ fruits.forEach(function (input) {
 ## 出典
 - [12月13日のTIL](../../2026/12/2026-12-13_study.md)
 
+## 2026-12-29の追記：配列メソッドのコールバック関数の引数
+`forEach()`、`filter()`、`find()`、`map()` のコールバックには次の3つの引数が渡される。
+
+| 仮引数 | 内容 |
+| --- | --- |
+| `value` | 現在処理している要素 |
+| `index` | 現在処理している要素のインデックス |
+| `array` | メソッドを呼び出した元の配列 |
+
+仮引数名は固定ではなく、必要なものだけを記述できる。
+
+```javascript
+const scores = [20, 30, 40];
+const callbackArgs = [];
+
+scores.forEach((value, index, array) => {
+  callbackArgs.push([value, index, array === scores]);
+});
+
+console.log(callbackArgs);
+// [[20, 0, true], [30, 1, true], [40, 2, true]]
+```
+
+- [MDN：Array.prototype.forEach()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+- [MDN：Array.prototype.filter()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+- [MDN：Array.prototype.find()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
+- [MDN：Array.prototype.map()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [JavaScriptの配列のfilter](JavaScript%E3%81%AE%E9%85%8D%E5%88%97%E3%81%AEfilter.md)
+- [JavaScriptの配列のfind](JavaScript%E3%81%AE%E9%85%8D%E5%88%97%E3%81%AEfind.md)
+- [JavaScriptの配列のmap](JavaScript%E3%81%AE%E9%85%8D%E5%88%97%E3%81%AEmap.md)
+- [2026-12-29の日付別TIL](../../2026/12/2026-12-29_study.md)
+
 ## 管理情報
 - 出典：上記「出典」参照（既存リンクを保持）
 - 学習日の根拠：既存の日付別TILリンクの最初の日付（今回ユーザー承認）。
 - 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)）
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：りんご／バナナ／みかん。
+
+- 2026-12-29追記：コールバックの3引数を照合・実行確認済み（Node.js v24.24.0、要素とインデックス、元の配列と同一であることを確認）。
 
 ## 復習管理
 - 学習日：2026-12-13

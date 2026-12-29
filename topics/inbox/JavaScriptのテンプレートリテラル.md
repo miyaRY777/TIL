@@ -43,11 +43,27 @@ console.log(`こんにちは、${name}さん`); // こんにちは、本田さ�
 ## 出典
 - [12月14日のTIL](../../2026/12/2026-12-14_study.md)
 
+## 2026-12-29の追記：map() との組み合わせ
+テンプレートリテラルと `map()` を組み合わせると、配列の各要素を使った文字列一覧を作成できる。
+
+```javascript
+const userList = [10, 20, 30, 40];
+const userIdList = userList.map(value => `user_${value}`);
+console.log(userIdList); // ["user_10", "user_20", "user_30", "user_40"]
+```
+
+- [MDN：テンプレートリテラル](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Template_literals)
+- [MDN：Array.prototype.map()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [JavaScriptの配列のmap](JavaScript%E3%81%AE%E9%85%8D%E5%88%97%E3%81%AEmap.md)
+- [2026-12-29の日付別TIL](../../2026/12/2026-12-29_study.md)
+
 ## 管理情報
 - 出典：上記「出典」参照（既存リンクを保持）
 - 学習日の根拠：既存の日付別TILリンクの最初の日付（今回ユーザー承認）。
 - 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)）
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：こんにちは、本田さん。
+
+- 2026-12-29追記：上記資料と照合・コード実行確認済み（Node.js v24.24.0、user_10〜user_40の4要素）。
 
 ## 復習管理
 - 学習日：2026-12-14

@@ -20,10 +20,11 @@ console.log(myMap.get("name")); // 本田
 `name` がキーで、`本田` が対応する値。
 
 ## 裏（要約）
-- 未記入（後で自分の言葉でまとめる）
+Mapでは、`set()` メソッドを使ってキーと値を登録し、`get()` メソッドを使ってキーに対応する値を取得する。
 
 ## つまずき
 - なし
+- 2026-12-29：Mapがキーと値の組を扱う点は理解しているが、オブジェクトリテラルとMapの登録方法を混同し、set()もget()も想起できなかった。
 
 ## いつ使う／いつ使わない
 - 未記入
@@ -50,13 +51,23 @@ console.log(myMap.get("name")); // 本田
 - 今回の照合：主問い・基本定義を照合（2026-12-23；[資料1](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)、[資料2](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/set)、[資料3](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/get)）
 - 今回のコード実行：Node.js v24.24.0、隔離環境でJavaScript例1件を実行。結果：本田。
 
+## 今回の復習・確認（2026-12-29）
+- 初回評価：思い出せなかった
+- 初回回答：マップオブジェクトを作成し、各括弧の中にキーと値の組み合わせを要素として記述し、キーと値の間にコロンを入れる。で、キーから値を取り出すためには、わかりません
+- つまずき：Mapがキーと値の組を扱う点は理解しているが、オブジェクトリテラルとMapの登録方法を混同し、set()もget()も想起できなかった。
+- 再回答：マップではセットメソッドを使ってキーと値を登録し、getメソッドを使ってキーに対応する値を取得する。
+- 修正後評価：正解（set()とget()の役割を正確に説明。初回評価は思い出せなかったのまま維持）
+- 照合資料：https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Map/set 、https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Map/get （2026-12-29取得・照合済み）
+- コード確認：Node.js v24.24.0でnew Map()、set("name","田中")、get("name")の値をassertで確認（成功）。
+- 次回管理：第1回（1日後）、2026-12-30。
+
 ## 復習管理
 - 学習日：2026-12-13
-- 復習状態：予定
+- 復習状態：reviewing
 - 復習段階：第1回（1日後）
-- 最終復習日：未実施
-- 次回復習日：2026-12-14
-- 最終評価：未評価
+- 最終復習日：2026-12-29
+- 次回復習日：2026-12-30
+- 最終評価：思い出せなかった
 
 ### 復習履歴
-- なし
+- 2026-12-29｜第1回（1日後）｜思い出せなかった｜次回：2026-12-30｜つまずき：Mapがキーと値の組を扱う点は理解しているが、オブジェクトリテラルとMapの登録方法を混同し、set()もget()も想起できなかった。
